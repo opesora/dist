@@ -14,17 +14,17 @@ A content management system for blogs and company sites in one program. You can 
 
 [Install Press](https://opesora.com/en/press/guide/install/) · [Checksums](https://github.com/opesora/dist/releases/download/press-v0.11.1/SHA256SUMS) · [Release notes](https://github.com/opesora/dist/releases/tag/press-v0.11.1)
 
-## Opesora Desktop Lite 0.1.16 · pilot
+## Opesora Desktop Lite 0.1.17 · early version
 
-Quotes, invoices and bookkeeping for very small companies, on your own computer. Use it with test data only. No tax adviser has reviewed it, and real invoice numbers are locked.
+Quotes, invoices and bookkeeping for very small companies, on your own computer. You can use it for your own business. No tax adviser has reviewed it, so you are responsible for your invoices, books and tax returns.
 
 | System | Download |
 | --- | --- |
-| Windows 10 or 11, 64-bit | [Desktop-Lite-0.1.16-Setup.exe](https://github.com/opesora/dist/releases/download/desktop-lite-v0.1.16/Desktop-Lite-0.1.16-Setup.exe) |
-| Debian and Ubuntu, 64-bit | [Desktop-Lite-0.1.16-Linux-x64.deb](https://github.com/opesora/dist/releases/download/desktop-lite-v0.1.16/Desktop-Lite-0.1.16-Linux-x64.deb) |
-| Fedora, 64-bit | [Desktop-Lite-0.1.16-Linux-x64.rpm](https://github.com/opesora/dist/releases/download/desktop-lite-v0.1.16/Desktop-Lite-0.1.16-Linux-x64.rpm) |
+| Windows 10 or 11, 64-bit | [Desktop-Lite-0.1.17-Setup.exe](https://github.com/opesora/dist/releases/download/desktop-lite-v0.1.17/Desktop-Lite-0.1.17-Setup.exe) |
+| Debian and Ubuntu, 64-bit | [Desktop-Lite-0.1.17-Linux-x64.deb](https://github.com/opesora/dist/releases/download/desktop-lite-v0.1.17/Desktop-Lite-0.1.17-Linux-x64.deb) |
+| Fedora, 64-bit | [Desktop-Lite-0.1.17-Linux-x64.rpm](https://github.com/opesora/dist/releases/download/desktop-lite-v0.1.17/Desktop-Lite-0.1.17-Linux-x64.rpm) |
 
-[Install Desktop Lite](https://opesora.com/en/desktop-lite/guide/install/) · [Checksums](https://github.com/opesora/dist/releases/download/desktop-lite-v0.1.16/SHA256SUMS) · [Release notes](https://github.com/opesora/dist/releases/tag/desktop-lite-v0.1.16)
+[Install Desktop Lite](https://opesora.com/en/desktop-lite/guide/install/) · [Checksums](https://github.com/opesora/dist/releases/download/desktop-lite-v0.1.17/SHA256SUMS) · [Release notes](https://github.com/opesora/dist/releases/tag/desktop-lite-v0.1.17)
 
 ## Good to know
 
